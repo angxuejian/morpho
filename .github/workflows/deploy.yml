@@ -3,7 +3,7 @@ name: release morpho
 on:
   push:
     branches:
-      - main-deploy
+      - main
 
 permissions:
   contents: write
