@@ -44,7 +44,8 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: main
           folder: dist
-          target-folder: morpho
+          target-folder: .
+          clean: true
 
       # 5. Get version
       - name: Get version
