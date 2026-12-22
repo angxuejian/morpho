@@ -42,9 +42,8 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4.9.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          branch: main
+          branch: gh-pages
           folder: dist
-          target-folder: dist
           clean: true
 
       # 5. Get version
