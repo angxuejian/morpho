@@ -44,7 +44,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           branch: main
           folder: dist
-          target-folder: .
+          target-folder: dist
           clean: true
 
       # 5. Get version
